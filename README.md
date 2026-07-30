@@ -1,16 +1,37 @@
-## Hi there 👋
+# Ricardo Hernández López
 
-<!--
-**ricardo-hl/ricardo-hl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Architect | Enterprise Solutions | AI Engineering
 
-Here are some ideas to get you started:
+Soy Arquitecto de Software con más de 24 años de experiencia diseñando soluciones empresariales e integrando Inteligencia Artificial en aplicaciones reales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Especialidades
+
+- Enterprise Software
+- Software Architecture
+- AI Agents
+- Multi-Agent Systems
+- Clean Architecture
+- .NET
+- NestJS
+- Angular
+- Python
+
+## Actualmente
+
+🚀 Desarrollando una plataforma AI-First para comercio.
+
+🤖 Investigando arquitecturas multiagente.
+
+🏗 Diseñando plataformas empresariales con IA.
+
+## Proyectos destacados
+
+- AI-First POS
+- Plataforma de Desarrollo Asistido por IA
+- iSecurity
+- Arquitectura Multiagente
+
+## Contacto
+
+LinkedIn:
+https://linkedin.com/in/ricardohl
